@@ -24,6 +24,8 @@ import streamlit as st
 from groq import Groq
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # ══════════════════════════════════════════════════════════════════
 # PAGE CONFIG (MUST BE FIRST)
 # ══════════════════════════════════════════════════════════════════
